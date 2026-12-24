@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xác suất trong Tiến Lên: bao lâu có heo, có hàng, tới trắng</title>
+  <meta name="description" content="Khả năng được chia heo, tứ quý, đôi thông hay tới trắng trong Tiến Lên là bao nhiêu? Số liệu thật từ năm triệu ván chia bằng máy tính và cách áp dụng.">
+  <link rel="canonical" href="https://tienlennova.com/vi-tien-len-odds.html">
+  <link rel="alternate" hreflang="en" href="https://tienlennova.com/tien-len-odds.html">
+  <link rel="alternate" hreflang="vi" href="https://tienlennova.com/vi-tien-len-odds.html">
+  <link rel="alternate" hreflang="x-default" href="https://tienlennova.com/tien-len-odds.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Xác suất trong Tiến Lên: bao lâu có heo, có hàng, tới trắng">
+  <meta property="og:description" content="Khả năng được chia heo, tứ quý, đôi thông hay tới trắng trong Tiến Lên là bao nhiêu? Số liệu thật từ năm triệu ván chia bằng máy tính và cách áp dụng.">
+  <meta property="og:image" content="https://tienlennova.com/cybernova-tienlen/share.png">
+  <meta property="og:url" content="https://tienlennova.com/vi-tien-len-odds.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0b0e17">
+  <link rel="icon" href="/cybernova-tienlen/icon-192.png">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1370786646765613" crossorigin="anonymous"></script>
+  
+  <style>
+:root { --bg: #0b0e17; --panel: #121722; --line: #232f48; --text: #e8eefc; --soft: #c8d3ea; --mute: #8a9bb8; --gold: #ffd700; --gold2: #d4af37; --teal: #00ffcc; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.65; }
+a { color: var(--gold); }
+.skip { position: absolute; left: -999px; top: 0; background: var(--gold); color: #000; padding: 8px 12px; z-index: 10; }
+.skip:focus { left: 8px; }
+header.top { position: sticky; top: 0; z-index: 5; background: rgba(11,14,23,.96); border-bottom: 2px solid var(--gold2); backdrop-filter: blur(6px); }
+.bar { max-width: 1040px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 12px; }
+.brand { color: var(--gold); font-weight: 900; letter-spacing: 1px; text-decoration: none; font-size: 18px; white-space: nowrap; }
+nav.main { display: flex; flex-wrap: wrap; gap: 2px 4px; flex: 1; }
+nav.main a { color: var(--soft); text-decoration: none; font-size: 14px; font-weight: 600; padding: 6px 8px; border-radius: 8px; }
+nav.main a:hover, nav.main a[aria-current="page"] { color: var(--gold); background: #182033; }
+.lang { color: var(--mute); font-size: 13px; text-decoration: none; border: 1px solid var(--line); border-radius: 8px; padding: 5px 9px; white-space: nowrap; }
+.cta { background: linear-gradient(135deg, var(--gold), var(--gold2)); color: #000; font-weight: 800; text-decoration: none; border-radius: 10px; padding: 8px 14px; white-space: nowrap; font-size: 14px; }
+.menu-btn { display: none; background: #182033; color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 14px; cursor: pointer; }
+main { max-width: 760px; margin: 0 auto; padding: 28px 16px 40px; }
+h1 { color: var(--gold); font-size: 32px; line-height: 1.25; margin: 6px 0 10px; }
+h2 { color: var(--gold); font-size: 22px; margin: 34px 0 8px; line-height: 1.3; }
+h3 { color: #fff; font-size: 17px; margin: 22px 0 4px; }
+p, li, dd { color: var(--soft); font-size: 16px; }
+.lead { font-size: 18px; color: var(--text); }
+ul, ol { padding-left: 22px; }
+li { margin: 4px 0; }
+.box { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin: 18px 0; }
+.box.note { border-color: var(--gold2); }
+.btn { display: inline-block; background: linear-gradient(135deg, var(--gold), var(--gold2)); color: #000; border-radius: 12px; padding: 14px 24px; font-weight: 800; font-size: 16px; text-decoration: none; margin: 8px 8px 8px 0; }
+.btn.alt { background: #182033; color: var(--text); border: 1px solid var(--line); }
+img.hero { width: 100%; height: auto; border-radius: 14px; border: 2px solid var(--gold2); margin: 10px 0 6px; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; color: var(--soft); }
+th { background: var(--panel); color: var(--gold); }
+dt { color: #fff; font-weight: 800; margin-top: 14px; }
+dd { margin: 2px 0 0 0; }
+.cards { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0 4px; }
+.cd { display: inline-flex; flex-direction: column; justify-content: space-between; width: 40px; height: 56px; background: #fff; color: #111; border-radius: 6px; border: 1px solid #999; padding: 3px 4px; font-weight: 800; font-size: 15px; line-height: 1; box-shadow: 0 2px 4px rgba(0,0,0,.4); }
+.cd.r { color: #c8102e; }
+.cd span:last-child { align-self: flex-end; font-size: 18px; }
+.cap { font-size: 13px; color: var(--mute); margin: 0 0 10px; }
+.toc { font-size: 15px; }
+.toc a { text-decoration: none; }
+form.contact label { display: block; font-weight: 700; margin: 12px 0 4px; color: #fff; }
+form.contact input, form.contact select, form.contact textarea { width: 100%; background: #0d121d; border: 1.5px solid #2a3850; color: #fff; border-radius: 8px; padding: 10px; font-size: 16px; font-family: inherit; }
+form.contact textarea { min-height: 140px; resize: vertical; }
+form.contact button { margin-top: 14px; border: 0; cursor: pointer; }
+.hp { position: absolute; left: -5000px; }
+.msg { display: none; margin-top: 12px; padding: 10px 12px; border-radius: 8px; font-weight: 700; }
+.msg.ok { display: block; background: rgba(0,255,204,.1); color: var(--teal); border: 1px solid var(--teal); }
+.msg.err { display: block; background: rgba(255,94,94,.1); color: #ff7a7a; border: 1px solid #ff7a7a; }
+footer.site { border-top: 1px solid var(--line); margin-top: 20px; }
+footer.site .in { max-width: 760px; margin: 0 auto; padding: 18px 16px 34px; font-size: 13px; color: var(--mute); }
+footer.site p { font-size: 13px; color: var(--mute); }
+footer.site nav a { display: inline-block; color: var(--soft); margin-right: 12px; font-size: 13px; }
+@media (max-width: 820px) {
+  .menu-btn { display: inline-block; }
+  nav.main { display: none; position: absolute; left: 0; right: 0; top: 100%; background: #0f1422; border-bottom: 2px solid var(--gold2); flex-direction: column; padding: 8px 12px 12px; }
+  nav.main.open { display: flex; }
+  nav.main a { font-size: 16px; padding: 10px 8px; }
+  .bar { position: relative; flex-wrap: nowrap; }
+  .bar .spacer { flex: 1; }
+  h1 { font-size: 26px; }
+}
+@media (max-width: 420px) { .lang { display: none; } .brand { font-size: 16px; } .cta { padding: 7px 10px; } }
+@media (min-width: 821px) { .bar .spacer { display: none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Tới nội dung</a>
+<header class="top"><div class="bar">
+  <a class="brand" href="/vi.html">TIẾN LÊN NOVA</a>
+  <span class="spacer"></span>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰ Menu</button>
+  <nav class="main" id="mainnav" aria-label="Menu"><a href="/vi.html">Trang chủ</a><a href="/vi-how-to-play.html">Cách chơi</a><a href="/vi-strategy.html">Mẹo chơi</a><a href="/vi-articles.html" aria-current="page">Bài viết</a><a href="/vi-glossary.html">Thuật ngữ</a><a href="/vi-history.html">Lịch sử</a><a href="/vi-faq.html">Hỏi đáp</a><a href="/vi-about.html">Giới thiệu</a><a href="/vi-contact.html">Liên hệ</a></nav>
+  <a class="lang" href="/tien-len-odds.html" hreflang="en" lang="en">English</a>
+  <a class="cta" href="/cybernova-tienlen/register.html?guest=1">Chơi miễn phí</a>
+</div></header>
+<main id="content">
+
+<h1>Xác suất trong Tiến Lên: bài đẹp thật ra bao lâu mới có?</h1>
+<p class="lead">"Nó lúc nào cũng có heo!" Nhà nào cũng có người nói câu này. Để biết thế nào là bình thường, chúng tôi cho máy tính chia năm triệu ván bốn người, tức hai mươi triệu tay bài mười ba lá, rồi đếm.</p>
+
+<h2>Bạn sẽ có mấy con heo?</h2>
+<p>Những số này tính được chính xác bằng công thức.</p>
+<table>
+<tr><th>Số heo trên tay</th><th>Khả năng</th><th>Khoảng</th></tr>
+<tr><td>Không có</td><td>30,4%</td><td>3 trên 10 ván</td></tr>
+<tr><td>Một con</td><td>43,9%</td><td>4 đến 5 trên 10 ván</td></tr>
+<tr><td>Hai con</td><td>21,3%</td><td>1 trên 5 ván</td></tr>
+<tr><td>Ba con</td><td>4,1%</td><td>1 trên 24 ván</td></tr>
+<tr><td>Bốn con (tới trắng)</td><td>0,26%</td><td>1 trên 379 ván</td></tr>
+</table>
+<p>Vậy không có con heo nào là chuyện rất thường, gần một phần ba số ván. Nếu kế hoạch của bạn nhất định phải có heo thì bạn cần thêm một kế hoạch nữa. Khoảng 44% số ván bạn có ít nhất một con heo đỏ.</p>
+
+<h2>Hàng xuất hiện nhiều cỡ nào?</h2>
+<table>
+<tr><th>Trong mười ba lá của bạn</th><th>Khả năng</th><th>Khoảng</th></tr>
+<tr><td>Từ ba đôi thông trở lên</td><td>8,4%</td><td>1 trên 12 ván</td></tr>
+<tr><td>Tứ quý (từ 3 đến A)</td><td>3,2%</td><td>1 trên 32 ván</td></tr>
+<tr><td>Từ bốn đôi thông trở lên</td><td>0,96%</td><td>1 trên 104 ván</td></tr>
+<tr><td>Có bất kỳ hàng nào</td><td>11,4%</td><td>1 trên 9 ván</td></tr>
+</table>
+<p>Một trên chín nghe có vẻ hiếm, nhưng bàn có tới bốn người. Trong 37,5% số ván, ít nhất một người được chia hàng. Nếu nhìn bài mình không có hàng, vẫn còn khoảng 30% khả năng một trong ba người kia có.</p>
+<p>Ba đôi thông là loại hàng bạn gặp nhiều nhất, hơn hẳn các loại khác. Nó chỉ chặt được một con heo, không chặt được đôi heo. Đó là lý do nên đánh hai con heo cùng lúc nếu có thể.</p>
+
+<h2>Tới trắng</h2>
+<table>
+<tr><th>Bộ bài</th><th>Khả năng</th><th>Khoảng</th></tr>
+<tr><td>Sáu đôi</td><td>0,45%</td><td>1 trên 222 ván</td></tr>
+<tr><td>Tứ quý heo</td><td>0,26%</td><td>1 trên 379 ván</td></tr>
+<tr><td>Tứ quý 3 (luật nhà)</td><td>0,26%</td><td>1 trên 379 ván</td></tr>
+<tr><td>Năm đôi thông (luật nhà)</td><td>0,065%</td><td>1 trên 1.500 ván</td></tr>
+<tr><td>Sảnh rồng, từ 3 đến A</td><td>0,058%</td><td>1 trên 1.700 ván</td></tr>
+<tr><td>Bất kỳ bộ nào ở trên</td><td>1,08%</td><td>1 trên 93 ván</td></tr>
+</table>
+<p>Riêng bạn thì khoảng 93 ván mới được tới trắng một lần. Tính cả bàn thì cứ khoảng 24 ván có một. Một buổi tối dài chơi 50 ván mà thấy hai lần là mức trung bình.</p>
+<p>Sáu đôi là bộ tới trắng hay gặp nhất, mà cũng dễ bỏ sót nhất. Các đôi không cần liền nhau. Khi bài bạn trông như một đống đôi nhỏ, hãy đếm lại.</p>
+
+<h2>Sảnh nhiều hơn bạn nghĩ</h2>
+<p>Trong 47% số ván bạn ghép được sảnh từ năm lá trở lên. Người mới hay bỏ sót vì có đôi nằm chen ở giữa. Đây là một sảnh năm lá nấp sau hai đôi:</p>
+<div class="cards" role="img" aria-label="4 bích, 5 chuồn, 5 cơ, 6 rô, 7 bích, 7 cơ, 8 chuồn"><span class="cd" aria-hidden="true"><span>4</span><span>♠</span></span><span class="cd" aria-hidden="true"><span>5</span><span>♣</span></span><span class="cd r" aria-hidden="true"><span>5</span><span>♥</span></span><span class="cd r" aria-hidden="true"><span>6</span><span>♦</span></span><span class="cd" aria-hidden="true"><span>7</span><span>♠</span></span><span class="cd r" aria-hidden="true"><span>7</span><span>♥</span></span><span class="cd" aria-hidden="true"><span>8</span><span>♣</span></span></div>
+<p>Bạn có thể đánh 4-5-6-7-8 và còn dư một con 5, một con 7, hoặc giữ hai đôi và chịu mấy lá rời. Không có cách nào luôn đúng. Hãy đếm xem mỗi cách còn lại bao nhiêu lượt đánh.</p>
+
+<h2>Áp dụng khi chơi</h2>
+<ul>
+  <li><strong>Đừng ngồi chờ phép màu.</strong> Chín ván mới có hàng một lần thì đó là phần thưởng thêm, không phải kế hoạch.</li>
+  <li><strong>Cẩn thận với con heo đỏ duy nhất.</strong> Có khoảng 30% khả năng ai đó được chia hàng, nên đánh heo đỏ sớm khi ba người kia còn đầy bài là lúc nguy hiểm nhất. Nguy cơ giảm dần khi bài ra và các đôi bị xé.</li>
+  <li><strong>Đừng suy diễn khi gặp vận xui.</strong> Năm ván liền không có heo có khả năng khoảng 1 trên 390. Chơi với gia đình nhiều năm thì ai rồi cũng gặp.</li>
+</ul>
+
+<h2>Chúng tôi đếm thế nào</h2>
+<p>Máy tính xào đủ bộ bài, chia bốn tay mười ba lá rồi kiểm tra từng tay xem có các bộ kể trên không, lặp lại năm triệu lần. Tứ quý heo không tính là hàng thường, vì tay bài đó thắng ngay. Bảng số heo được kiểm lại bằng công thức chính xác, hai kết quả chỉ lệch nhau vài phần trăm của một phần trăm. Các số khác đã làm tròn và có thể xê dịch rất nhỏ nếu chạy lại.</p>
+
+<h2>Bài viết khác</h2>
+<ul>
+  <li><a href="/vi-north-vs-south.html">Tiến Lên miền Bắc và miền Nam khác nhau thế nào?</a></li>
+  <li><a href="/vi-beginner-mistakes.html">9 lỗi người mới hay mắc, và cách sửa</a></li>
+  <li><a href="/vi-articles.html">Tất cả bài viết</a></li>
+</ul>
+<p><a class="btn" href="/cybernova-tienlen/register.html?guest=1">▶ Chơi một ván</a></p>
+
+</main>
+<footer class="site"><div class="in">
+  <nav aria-label="footer"><a href="/vi.html">Trang chủ</a><a href="/vi-how-to-play.html">Cách chơi</a><a href="/vi-strategy.html">Mẹo chơi</a><a href="/vi-articles.html">Bài viết</a><a href="/vi-glossary.html">Thuật ngữ</a><a href="/vi-history.html">Lịch sử</a><a href="/vi-faq.html">Hỏi đáp</a><a href="/vi-about.html">Giới thiệu</a><a href="/vi-contact.html">Liên hệ</a><a href="/cybernova-tienlen/privacy.html">Chính sách bảo mật và Điều khoản</a></nav>
+  <p>Tiến Lên Nova là trò chơi bài miễn phí để giải trí. Chip chỉ là điểm trong game, không có giá trị tiền mặt: không thể mua, bán hay đổi ra tiền hoặc giải thưởng, và không có cách nào thắng tiền thật. Dành cho người chơi từ 18 tuổi trở lên.</p>
+  <p>© 2026 Tiến Lên Nova · Cập nhật lần cuối: 23 tháng 12 năm 2026</p>
+</div></footer>
+</body>
+</html>

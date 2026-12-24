@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đếm bài Tiến Lên mà không cần trí nhớ siêu phàm</title>
+  <meta name="description" content="Cách đếm bài Tiến Lên đơn giản: nên nhớ lá nào, dùng bài trên tay để loại trừ hàng, một số đã hết làm gãy sảnh ra sao, kèm bài tập ngắn.">
+  <link rel="canonical" href="https://tienlennova.com/vi-card-counting.html">
+  <link rel="alternate" hreflang="en" href="https://tienlennova.com/card-counting.html">
+  <link rel="alternate" hreflang="vi" href="https://tienlennova.com/vi-card-counting.html">
+  <link rel="alternate" hreflang="x-default" href="https://tienlennova.com/card-counting.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Đếm bài Tiến Lên mà không cần trí nhớ siêu phàm">
+  <meta property="og:description" content="Cách đếm bài Tiến Lên đơn giản: nên nhớ lá nào, dùng bài trên tay để loại trừ hàng, một số đã hết làm gãy sảnh ra sao, kèm bài tập ngắn.">
+  <meta property="og:image" content="https://tienlennova.com/cybernova-tienlen/share.png">
+  <meta property="og:url" content="https://tienlennova.com/vi-card-counting.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0b0e17">
+  <link rel="icon" href="/cybernova-tienlen/icon-192.png">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1370786646765613" crossorigin="anonymous"></script>
+  
+  <style>
+:root { --bg: #0b0e17; --panel: #121722; --line: #232f48; --text: #e8eefc; --soft: #c8d3ea; --mute: #8a9bb8; --gold: #ffd700; --gold2: #d4af37; --teal: #00ffcc; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.65; }
+a { color: var(--gold); }
+.skip { position: absolute; left: -999px; top: 0; background: var(--gold); color: #000; padding: 8px 12px; z-index: 10; }
+.skip:focus { left: 8px; }
+header.top { position: sticky; top: 0; z-index: 5; background: rgba(11,14,23,.96); border-bottom: 2px solid var(--gold2); backdrop-filter: blur(6px); }
+.bar { max-width: 1040px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 12px; }
+.brand { color: var(--gold); font-weight: 900; letter-spacing: 1px; text-decoration: none; font-size: 18px; white-space: nowrap; }
+nav.main { display: flex; flex-wrap: wrap; gap: 2px 4px; flex: 1; }
+nav.main a { color: var(--soft); text-decoration: none; font-size: 14px; font-weight: 600; padding: 6px 8px; border-radius: 8px; }
+nav.main a:hover, nav.main a[aria-current="page"] { color: var(--gold); background: #182033; }
+.lang { color: var(--mute); font-size: 13px; text-decoration: none; border: 1px solid var(--line); border-radius: 8px; padding: 5px 9px; white-space: nowrap; }
+.cta { background: linear-gradient(135deg, var(--gold), var(--gold2)); color: #000; font-weight: 800; text-decoration: none; border-radius: 10px; padding: 8px 14px; white-space: nowrap; font-size: 14px; }
+.menu-btn { display: none; background: #182033; color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 14px; cursor: pointer; }
+main { max-width: 760px; margin: 0 auto; padding: 28px 16px 40px; }
+h1 { color: var(--gold); font-size: 32px; line-height: 1.25; margin: 6px 0 10px; }
+h2 { color: var(--gold); font-size: 22px; margin: 34px 0 8px; line-height: 1.3; }
+h3 { color: #fff; font-size: 17px; margin: 22px 0 4px; }
+p, li, dd { color: var(--soft); font-size: 16px; }
+.lead { font-size: 18px; color: var(--text); }
+ul, ol { padding-left: 22px; }
+li { margin: 4px 0; }
+.box { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin: 18px 0; }
+.box.note { border-color: var(--gold2); }
+.btn { display: inline-block; background: linear-gradient(135deg, var(--gold), var(--gold2)); color: #000; border-radius: 12px; padding: 14px 24px; font-weight: 800; font-size: 16px; text-decoration: none; margin: 8px 8px 8px 0; }
+.btn.alt { background: #182033; color: var(--text); border: 1px solid var(--line); }
+img.hero { width: 100%; height: auto; border-radius: 14px; border: 2px solid var(--gold2); margin: 10px 0 6px; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; color: var(--soft); }
+th { background: var(--panel); color: var(--gold); }
+dt { color: #fff; font-weight: 800; margin-top: 14px; }
+dd { margin: 2px 0 0 0; }
+.cards { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0 4px; }
+.cd { display: inline-flex; flex-direction: column; justify-content: space-between; width: 40px; height: 56px; background: #fff; color: #111; border-radius: 6px; border: 1px solid #999; padding: 3px 4px; font-weight: 800; font-size: 15px; line-height: 1; box-shadow: 0 2px 4px rgba(0,0,0,.4); }
+.cd.r { color: #c8102e; }
+.cd span:last-child { align-self: flex-end; font-size: 18px; }
+.cap { font-size: 13px; color: var(--mute); margin: 0 0 10px; }
+.toc { font-size: 15px; }
+.toc a { text-decoration: none; }
+form.contact label { display: block; font-weight: 700; margin: 12px 0 4px; color: #fff; }
+form.contact input, form.contact select, form.contact textarea { width: 100%; background: #0d121d; border: 1.5px solid #2a3850; color: #fff; border-radius: 8px; padding: 10px; font-size: 16px; font-family: inherit; }
+form.contact textarea { min-height: 140px; resize: vertical; }
+form.contact button { margin-top: 14px; border: 0; cursor: pointer; }
+.hp { position: absolute; left: -5000px; }
+.msg { display: none; margin-top: 12px; padding: 10px 12px; border-radius: 8px; font-weight: 700; }
+.msg.ok { display: block; background: rgba(0,255,204,.1); color: var(--teal); border: 1px solid var(--teal); }
+.msg.err { display: block; background: rgba(255,94,94,.1); color: #ff7a7a; border: 1px solid #ff7a7a; }
+footer.site { border-top: 1px solid var(--line); margin-top: 20px; }
+footer.site .in { max-width: 760px; margin: 0 auto; padding: 18px 16px 34px; font-size: 13px; color: var(--mute); }
+footer.site p { font-size: 13px; color: var(--mute); }
+footer.site nav a { display: inline-block; color: var(--soft); margin-right: 12px; font-size: 13px; }
+@media (max-width: 820px) {
+  .menu-btn { display: inline-block; }
+  nav.main { display: none; position: absolute; left: 0; right: 0; top: 100%; background: #0f1422; border-bottom: 2px solid var(--gold2); flex-direction: column; padding: 8px 12px 12px; }
+  nav.main.open { display: flex; }
+  nav.main a { font-size: 16px; padding: 10px 8px; }
+  .bar { position: relative; flex-wrap: nowrap; }
+  .bar .spacer { flex: 1; }
+  h1 { font-size: 26px; }
+}
+@media (max-width: 420px) { .lang { display: none; } .brand { font-size: 16px; } .cta { padding: 7px 10px; } }
+@media (min-width: 821px) { .bar .spacer { display: none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Tới nội dung</a>
+<header class="top"><div class="bar">
+  <a class="brand" href="/vi.html">TIẾN LÊN NOVA</a>
+  <span class="spacer"></span>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰ Menu</button>
+  <nav class="main" id="mainnav" aria-label="Menu"><a href="/vi.html">Trang chủ</a><a href="/vi-how-to-play.html">Cách chơi</a><a href="/vi-strategy.html">Mẹo chơi</a><a href="/vi-articles.html" aria-current="page">Bài viết</a><a href="/vi-glossary.html">Thuật ngữ</a><a href="/vi-history.html">Lịch sử</a><a href="/vi-faq.html">Hỏi đáp</a><a href="/vi-about.html">Giới thiệu</a><a href="/vi-contact.html">Liên hệ</a></nav>
+  <a class="lang" href="/card-counting.html" hreflang="en" lang="en">English</a>
+  <a class="cta" href="/cybernova-tienlen/register.html?guest=1">Chơi miễn phí</a>
+</div></header>
+<main id="content">
+
+<h1>Đếm bài mà không cần trí nhớ siêu phàm</h1>
+<p class="lead">Không ai cần nhớ hết 52 lá. Trong Tiến Lên, chỉ vài thông tin đã cho bạn phần lớn lợi ích, và tối nay bạn có thể bắt đầu với đúng một thứ. Đây chỉ là chú ý khi chơi, người chơi cẩn thận xưa nay vẫn làm vậy.</p>
+
+<h2>Mức 1: chỉ đếm heo</h2>
+<p>Có bốn con heo. Trừ số heo trên tay bạn, rồi đếm lùi khi các con khác ra. Chỉ vậy thôi.</p>
+<p>Ví dụ bạn giữ 2 chuồn, và cả hai con heo đỏ đã ra. Chỉ còn 2 bích, mà con của bạn lớn hơn. Lúc này heo của bạn là lá lẻ lớn nhất ván, chỉ có hàng mới cản được. Bạn có một cách chắc chắn để giành quyền đi đúng lúc mình muốn, trừ khi vẫn còn hàng đâu đó.</p>
+
+<h2>Mức 2: đếm thêm A</h2>
+<p>Khi đếm heo đã quen, thêm bốn con A. Giờ bạn biết con K của mình đáng giá bao nhiêu. K cơ là con K lớn nhất, nên chỉ có A và heo lớn hơn nó. Đầu ván là tám lá. Nếu bạn giữ một A, một heo và bốn lá nữa đã ra, cả ván chỉ còn hai lá chặn được con K theo cách thường.</p>
+<div class="cards" role="img" aria-label="K cơ, A bích, 2 chuồn"><span class="cd r" aria-hidden="true"><span>K</span><span>♥</span></span><span class="cd" aria-hidden="true"><span>A</span><span>♠</span></span><span class="cd" aria-hidden="true"><span>2</span><span>♣</span></span></div>
+<p>Lúc mới chia, ba lá này trông bình thường. Đến cuối ván, khi các lá cao đã ra bớt, đó có thể là ba lượt thắng liên tiếp.</p>
+
+<h2>Mức 3: dùng bài của mình để loại trừ hàng</h2>
+<p>Mẹo này không tốn chút trí nhớ nào. Tứ quý cần đủ bốn lá cùng số. Chỉ cần bạn giữ một lá của số nào thì không ai khác có tứ quý số đó.</p>
+<p>Vậy hãy nhìn mười ba lá của mình và hỏi: mình <em>thiếu</em> số nào? Nếu bạn có ít nhất một lá ở mọi số trừ 6 và 10, thì tứ quý duy nhất có thể chống lại bạn là 6 và 10. Khi một con 6 và một con 10 đã ra, không còn tứ quý nào nữa.</p>
+<p>Đôi thông cũng tương tự. Một đôi cần hai lá, nên số nào đã có ba lá ra rồi hoặc nằm trên tay bạn thì không thể thành đôi của ai khác. Ba đôi thông cần ba số liền nhau. Khi 7 và 10 đã bị loại, không ai ghép đôi thông băng qua hai số đó được.</p>
+
+<h2>Mức 4: sảnh bị gãy</h2>
+<p>Sảnh không nhảy cóc qua một số được. Nếu cả bốn con 10 đã ra hoặc nằm trên tay bạn, người khác không thể có sảnh nào đi qua 10. Còn lại gì? Các sảnh trong khoảng 3 đến 9, hoặc J-Q-K và J-Q-K-A ở trên cùng. Sảnh năm lá kết thúc bằng lá cao là không thể có nữa.</p>
+<div class="cards" role="img" aria-label="5 bích, 6 rô, 7 chuồn, 8 cơ, 9 cơ"><span class="cd" aria-hidden="true"><span>5</span><span>♠</span></span><span class="cd r" aria-hidden="true"><span>6</span><span>♦</span></span><span class="cd" aria-hidden="true"><span>7</span><span>♣</span></span><span class="cd r" aria-hidden="true"><span>8</span><span>♥</span></span><span class="cd r" aria-hidden="true"><span>9</span><span>♥</span></span></div>
+<p>Khi đó sảnh 5 đến 9 này không sảnh năm lá nào chặn nổi, vì 9 cơ là con 9 lớn nhất và không ai leo qua nó được. Các số 7, 8 và 10 rất đáng để ý, vì rất nhiều sảnh cần tới chúng.</p>
+
+<h2>Bỏ lượt nói lên điều gì</h2>
+<p>Khi có người bỏ qua đôi 6, có thể họ không có đôi lớn hơn. Cũng có thể họ đang để dành. Hãy coi đó là gợi ý, không phải bằng chứng. Gợi ý mạnh lên khi lặp lại: ai bỏ qua ba đôi liên tiếp thì nhiều khả năng chỉ còn lá lẻ và sảnh. Nó cũng mạnh hơn khi người đó còn ít bài và có đủ lý do để đánh.</p>
+
+<h2>Bài tập ngắn</h2>
+<ul>
+  <li><strong>Mười ván đầu:</strong> chỉ đếm heo. Hết ván, thử nói ai đánh con heo cuối.</li>
+  <li><strong>Mười ván sau:</strong> đếm heo và A.</li>
+  <li><strong>Tiếp theo:</strong> trước lượt đầu tiên, kể ra những số bạn không có. Đó là các tứ quý có thể xuất hiện.</li>
+</ul>
+<p>Tập với máy rất hợp, vì giữa các ván bạn muốn nghĩ bao lâu cũng được. Máy mức Khó cũng đếm bài, nhưng chỉ dựa vào những lá đã ra. Nó không bao giờ nhìn bài của bạn.</p>
+
+<h2>Những thứ nên bỏ qua</h2>
+<p>Đừng cố nhớ các lá lẻ nhỏ, hay ai đã đánh con 5 chất gì. Việc đó tốn sức mà hiếm khi làm bạn đổi quyết định. Nếu giữa ván lỡ quên, cứ bỏ qua và nhìn xem mỗi người còn mấy lá. Con số đó, hiện ngay cạnh tên từng người, đáng giá hơn việc nhớ hết các con 4.</p>
+
+<h2>Bài viết khác</h2>
+<ul>
+  <li><a href="/vi-tien-len-odds.html">Xác suất trong Tiến Lên: bài đẹp thật ra bao lâu mới có?</a></li>
+  <li><a href="/vi-north-vs-south.html">Tiến Lên miền Bắc và miền Nam khác nhau thế nào?</a></li>
+  <li><a href="/vi-articles.html">Tất cả bài viết</a></li>
+</ul>
+<p><a class="btn" href="/cybernova-tienlen/register.html?guest=1">▶ Chơi một ván</a></p>
+
+</main>
+<footer class="site"><div class="in">
+  <nav aria-label="footer"><a href="/vi.html">Trang chủ</a><a href="/vi-how-to-play.html">Cách chơi</a><a href="/vi-strategy.html">Mẹo chơi</a><a href="/vi-articles.html">Bài viết</a><a href="/vi-glossary.html">Thuật ngữ</a><a href="/vi-history.html">Lịch sử</a><a href="/vi-faq.html">Hỏi đáp</a><a href="/vi-about.html">Giới thiệu</a><a href="/vi-contact.html">Liên hệ</a><a href="/cybernova-tienlen/privacy.html">Chính sách bảo mật và Điều khoản</a></nav>
+  <p>Tiến Lên Nova là trò chơi bài miễn phí để giải trí. Chip chỉ là điểm trong game, không có giá trị tiền mặt: không thể mua, bán hay đổi ra tiền hoặc giải thưởng, và không có cách nào thắng tiền thật. Dành cho người chơi từ 18 tuổi trở lên.</p>
+  <p>© 2026 Tiến Lên Nova · Cập nhật lần cuối: 23 tháng 12 năm 2026</p>
+</div></footer>
+</body>
+</html>
